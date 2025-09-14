@@ -506,7 +506,7 @@ namespace audiamus.aaxconv {
       if (!string.IsNullOrWhiteSpace (Settings.FFMpegDirectory)) {
         succ = await _converter.VerifyFFmpegPathVersionAsync (_interactionHandler.Interact);
       } else {
-        string ffmpegdir = ApplEnv.ApplDirectory;
+        string ffmpegdir = ApplEnv.ApplDirectory ?? string.Empty;
         string path = Path.Combine (ffmpegdir, FFmpeg.FFMPEG_EXE);
         if (File.Exists (path)) {
           Settings.FFMpegDirectory = ffmpegdir;

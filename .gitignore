@@ -3,6 +3,7 @@ bin
 obj
 packages
 *.bak
+*.user
 /src/AaxAudioConverter/*.user
 /src/AaxAudioConverter/FodyWeavers.xsd
 /src/AaxAudioConverter/ffmpeg.exe

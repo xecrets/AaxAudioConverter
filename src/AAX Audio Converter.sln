@@ -1,7 +1,6 @@
-
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.31205.134
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AaxAudioConverter", "AaxAudioConverter\AaxAudioConverter.csproj", "{D186DE5D-0DEC-4FE8-80BC-9F473E804604}"
 EndProject
@@ -25,6 +24,13 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TreeDecomposition", "TreeDecomposition\TreeDecomposition.csproj", "{BBEFB463-1F6C-4D35-AF83-B5C3CEA9915E}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PerfLib", "PerfLib\PerfLib.csproj", "{AB642D01-29BF-4FBC-A001-E1795AC38108}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		..\.gitignore = ..\.gitignore
+		AaxAudioConverter\Properties\PublishProfiles\FolderProfile-arm64.pubxml = AaxAudioConverter\Properties\PublishProfiles\FolderProfile-arm64.pubxml
+		AaxAudioConverter\Properties\PublishProfiles\FolderProfile.pubxml = AaxAudioConverter\Properties\PublishProfiles\FolderProfile.pubxml
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
