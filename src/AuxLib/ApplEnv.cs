@@ -29,7 +29,7 @@ namespace audiamus.aux {
     public static string AssemblyGuid { get; } = getAttribute<GuidAttribute> ()?.Value;  
 
     public static string ApplName { get; } = EntryAssembly.GetName ().Name;
-    public static string ApplDirectory { get; } = Path.GetDirectoryName(EntryAssembly.Location);
+    public static string ApplDirectory { get; } = Path.GetDirectoryName(AppContext.BaseDirectory);
     public static string LocalDirectoryRoot { get; } = Environment.GetFolderPath (Environment.SpecialFolder.LocalApplicationData);
     public static string LocalCompanyDirectory { get; } = Path.Combine (LocalDirectoryRoot, getCompanyFileName());
     public static string LocalApplDirectory { get; } = Path.Combine (LocalCompanyDirectory, ApplName);
